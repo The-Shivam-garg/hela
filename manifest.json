@@ -1,0 +1,9 @@
+{
+    "name": "HeLa Test dApp",
+    "description": "A demo dApp using HeLa Chain on Farcaster",
+    "icon": "https://yourapp.com/icon.png",
+    "url": "https://yourapp.com",
+    "chains": [],
+    "requestedCapabilities": ["wallet"]
+  }
+  
